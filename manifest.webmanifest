@@ -1,0 +1,12 @@
+{
+  "name": "COSMO 공헌이익",
+  "short_name": "COSMO 공헌이익",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f131b",
+  "theme_color": "#0f131b",
+  "icons": [
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}
